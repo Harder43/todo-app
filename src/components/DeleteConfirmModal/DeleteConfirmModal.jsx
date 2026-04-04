@@ -1,4 +1,13 @@
-export default function DeleteConfirmModal({ onCancel, onConfirm, message }) {
+export default function DeleteConfirmModal({
+  onCancel,
+  onConfirm,
+  message,
+  deletingId,
+  isDeletingCompleted,
+}) {
+  const showModal = deletingId || isDeletingCompleted
+  if (!showModal) return null
+
   return (
     <>
       <div className=" fixed inset-0">
