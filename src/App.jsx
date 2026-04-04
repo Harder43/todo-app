@@ -23,6 +23,7 @@ function App() {
     setDeletingId,
     isDeletingCompleted,
     setIsDeletingCompleted,
+    onReorder,
   } = useTodoManagement()
 
   return (
@@ -41,6 +42,7 @@ function App() {
         setDeletingId={setDeletingId}
         toggleComplete={toggleComplete}
         handleUpdate={handleUpdate}
+        onReorder={onReorder}
       />
 
       <DeleteConfirmModal

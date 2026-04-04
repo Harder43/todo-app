@@ -10,6 +10,7 @@ export default function MainContent({
   setDeletingId,
   toggleComplete,
   handleUpdate,
+  onReorder,
 }) {
   const [filter, setFilter] = useState('all')
 
@@ -28,6 +29,7 @@ export default function MainContent({
         setDeletingId={setDeletingId}
         toggleComplete={toggleComplete}
         handleUpdate={handleUpdate}
+        onReorder={onReorder}
       />
     </div>
   )
